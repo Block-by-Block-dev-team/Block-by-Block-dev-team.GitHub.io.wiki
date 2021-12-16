@@ -1,1 +1,1 @@
-Docs:[Here](Block-by-Block.github.io/docs/) for the website(Block by Block homepage)
+Docs:[Here](https://Block-by-Block.github.io/docs/) for the website(Block by Block homepage)
